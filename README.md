@@ -1,15 +1,7 @@
-### 🔭 Sobre mim
-- Atualmente, estou focado em desenvolver negócios para empresas e micro-empresas, usando minhas habilidades em React, Laravel e outras habilidades web que eu tenho.
-
-### 🔭 Linguagens
-💬 Minhas linguagens são **java, php e javascript**.
-
-### 🔭 Cursos de Qualificação
-- 💬 Participei dos Cursos de Qualificação do **SENAI RJ MARACANÃ**
-- 💬 [Programador Back-End] (no SENAI MARACANÃ) (Java + MySQL + Modelagem de Sistemas + API Restful)
-
-# 📫 Contato
-📫 Minha caixa de entrada está sempre aberta. Se tiver alguma pergunta será um prazer conversar com você! Bora conversar? aleclimadev@gmail.com
-
-
-
+- 💻 Desenvolvo aplicações web e tenho especialidade em **JavaScript e seu ecossistema**, além de **Laravel**.
+- ☁️ Tenho domínio na administração de **VPS** e trabalho bastante com infraestrutura em nuvem, especialmente **Oracle Cloud**.
+- 🕶️ No hackathon da **Petrobras**, desenvolvi um software para **smart glasses** e preparei o pitch de vendas da solução para a Petrobras.
+- 🌱 Contribuo com projetos **open source**, colaborando em código e soluções usadas por outras pessoas.
+- 🐧 Trabalho com **Linux** em ambientes de desenvolvimento e infraestrutura.
+- 🧩 Aplico princípios de **design e arquitetura de software** para estruturar sistemas e orientar decisões de desenvolvimento.
+- 📣 Conecto desenvolvimento e produto: também trabalho a forma de posicionar e apresentar soluções de software.
