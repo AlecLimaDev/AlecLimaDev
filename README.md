@@ -1,6 +1,6 @@
 - 💻 Desenvolvo aplicações web e tenho especialidade em **JavaScript e seu ecossistema**, além de **Laravel**.
 - ☁️ Tenho domínio na administração de **VPS** e trabalho bastante com infraestrutura em nuvem, especialmente **Oracle Cloud**.
-- 🕶️ No hackathon da **Petrobras**, desenvolvi um software para **smart glasses** e preparei o pitch de vendas da solução para a Petrobras.
+- 🕶️ No hackathon da **Petrobras**, desenvolvi um software para **smart glasses** e preparei o pitch de vendas da solução.
 - 🌱 Contribuo com projetos **open source**, colaborando em código e soluções usadas por outras pessoas.
 - 🐧 Trabalho com **Linux** em ambientes de desenvolvimento e infraestrutura.
 - 🧩 Aplico princípios de **design e arquitetura de software** para estruturar sistemas e orientar decisões de desenvolvimento.
