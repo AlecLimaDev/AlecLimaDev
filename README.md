@@ -1,4 +1,4 @@
-- 💻 Desenvolvo aplicações web e tenho especialidade em **JavaScript e seu ecossistema**, além de **Laravel**.
+- 💻 Desenvolvo soluções de software para **web, desktop e mobile**. Minha maior profundidade técnica está em **JavaScript e seu ecossistema**, além de **Laravel**.
 - ☁️ Tenho domínio na administração de **VPS** e trabalho bastante com infraestrutura em nuvem, especialmente **Oracle Cloud**.
 - 🕶️ No hackathon da **Petrobras**, desenvolvi um software para **smart glasses** e preparei o pitch de vendas da solução.
 - 🌱 Contribuo com projetos **open source**, colaborando em código e soluções usadas por outras pessoas.
