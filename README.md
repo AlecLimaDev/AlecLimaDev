@@ -1,7 +1,7 @@
-- 💻 Desenvolvo soluções de software para **web, desktop e mobile**. Minha maior profundidade técnica está em **JavaScript e seu ecossistema**, além de **Laravel**.
-- ☁️ Tenho domínio na administração de **VPS** e trabalho bastante com infraestrutura em nuvem, especialmente **Oracle Cloud**.
-- 🕶️ No hackathon da **Petrobras**, desenvolvi um software para **smart glasses** e preparei o pitch de vendas da solução.
-- 🌱 Contribuo com projetos **open source**, colaborando em código e soluções usadas por outras pessoas.
-- 🐧 Trabalho com **Linux** em ambientes de desenvolvimento e infraestrutura.
-- 🧩 Aplico princípios de **design e arquitetura de software** para estruturar sistemas e orientar decisões de desenvolvimento.
-- 📣 Conecto desenvolvimento e produto: também trabalho a forma de posicionar e apresentar soluções de software.
+💻 I develop software solutions for **web, desktop, and mobile**. My greatest technical expertise is in **JavaScript and its ecosystem**, as well as **Laravel**.
+☁️ I have expertise in **VPS** administration and work extensively with cloud infrastructure, especially **Oracle Cloud**.
+🕶️ At the **Petrobras** hackathon, I developed software for **smart glasses** and prepared the sales pitch for the solution.
+🌱 I contribute to **open-source** projects, collaborating on code and solutions used by others.
+🐧 I work with **Linux** in development and infrastructure environments.
+🧩 I apply software design and architecture principles to structure systems and guide development decisions.
+📣 Connecting development and product: I also work on how to position and present software solutions.- 
